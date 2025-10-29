@@ -1,0 +1,6 @@
+ {
+   "prefix": "!",
+   "ticketCategory": "Tickets",
+   "adminRole": "Admin",
+   "moderatorRole": "Moderator"
+ }
